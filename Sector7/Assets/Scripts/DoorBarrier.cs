@@ -1,3 +1,12 @@
+// ============================================================
+// Проєкт:      Sector 7 («Сектор 7»), лабораторні роботи № 2–9
+// Дисципліна:  «C# Unity для написання ігор», ЧДТУ
+// Розробник:   Дробілко Владислав, група ПЗ-25
+// Email:       v.s.drobilko.fitis25@chdtu.edu.ua
+// Дата:        13.11.2026
+// Файл:        Assets/Scripts/DoorBarrier.cs
+// ============================================================
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Rendering.Universal;
